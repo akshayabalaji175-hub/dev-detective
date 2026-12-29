@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Detective | GitHub Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Dev Detective</h1>
+            <p>Discover developers. Explore their code.</p>
+        </header>
+
+        <section class="search-section">
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter GitHub username..."
+            >
+            <button id="searchBtn">Search</button>
+        </section>
+
+        <div id="loading" class="hidden">
+            Loading profile...
+        </div>
+
+        <div id="error" class="hidden"></div>
+
+        <section id="profile" class="hidden">
+            <div class="profile-card">
+                <img id="avatar" src="" alt="Profile Avatar">
+
+                <h2 id="name"></h2>
+                <p id="bio"></p>
+
+                <div class="profile-details">
+                    <p>Username: <span id="login"></span></p>
+                    <p>Joined: <span id="joined"></span></p>
+                    <p id="portfolioRow" class="hidden">
+    Portfolio:
+    <a id="portfolio" href="#" target="_blank" rel="noopener noreferrer">
+        Visit Website
+    </a>
+</p>
+                </div>
+
+                <a id="githubLink" href="#" target="_blank">
+                    View GitHub Profile
+                </a>
+            </div>
+        </section>
+
+        <section id="repositories" class="hidden">
+            <h2>Latest Repositories</h2>
+            <div id="repoList"></div>
+        </section>
+
+<section class="battle-section">
+    <h2>⚔️ GitHub Battle Mode</h2>
+    <p>Compare two developers and discover who has more stars!</p>
+
+    <button id="battleToggle">Enable Battle Mode</button>
+
+    <div id="battleInputs" class="hidden">
+        <input type="text" id="userOne" placeholder="First GitHub username">
+        <input type="text" id="userTwo" placeholder="Second GitHub username">
+
+        <button id="battleBtn">Compare Developers</button>
+    </div>
+
+    <div id="battleLoading" class="hidden">
+        Comparing developers...
+    </div>
+
+    <div id="battleResults"></div>
+</section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #f8fafc;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 38px;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #94a3b8;
+}
+
+.search-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    background: #1e293b;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+button {
+    padding: 14px 22px;
+    background: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #0369a1;
+}
+
+.profile-card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 30px;
+    border: 1px solid #334155;
+}
+
+#avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.profile-card h2 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+#bio {
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+.profile-details {
+    text-align: left;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+#githubLink {
+    display: inline-block;
+    background: #0284c7;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+}
+
+#repositories h2 {
+    margin-bottom: 15px;
+    color: #38bdf8;
+}
+
+.repo-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    padding: 18px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.repo-card h3 {
+    margin-bottom: 8px;
+}
+
+.repo-card p {
+    color: #94a3b8;
+    margin-bottom: 8px;
+}
+
+.hidden {
+    display: none;
+}
+
+#error {
+    color: #f87171;
+    background: #451a1a;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+#loading {
+    text-align: center;
+    color: #38bdf8;
+    margin: 20px;
+}
+
+@media (max-width: 500px) {
+    .search-section {
+        flex-direction: column;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+}
+
+/* Battle Mode */
+
+.battle-section {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 35px;
+    text-align: center;
+}
+
+.battle-section h2 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.battle-section p {
+    color: #94a3b8;
+    margin-bottom: 18px;
+}
+
+#battleInputs {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+#battleResults {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.battle-card {
+    flex: 1;
+    min-width: 220px;
+    background: #0f172a;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+.battle-card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.battle-card img {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    margin-bottom: 12px;
+}
+
+.battle-winner {
+    border: 2px solid #22c55e;
+}
+
+.battle-loser {
+    border: 2px solid #ef4444;
+}
+
+#battleLoading {
+    color: #38bdf8;
+    margin-top: 20px;
+}
+.hidden {
+    display: none !important;
+}
